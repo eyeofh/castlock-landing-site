@@ -1,0 +1,3 @@
+# macOS metadata — these were being served publicly from the deploy root
+# before 2026-09-10. Keep them out of the repo so that cannot recur.
+.DS_Store

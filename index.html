@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CastLock — Keep AI Characters Consistent in Gemini &amp; ChatGPT</title>
+  <meta name="description" content="CastLock locks a character's hair, face, and wardrobe into one reusable prompt — so Gemini and ChatGPT stop redesigning them on image ten. $50, once.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="assets/castlock-icon.png" />
+
+  <link rel="canonical" href="https://castlock.thoughtfold.app">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="CastLock — Keep AI Characters Consistent in Gemini & ChatGPT">
+  <meta property="og:description" content="Lock a character's hair, face, wardrobe, and small details into one prompt. Reuse it in Gemini or ChatGPT — the tenth image still looks like the first. $50, once.">
+  <meta property="og:url" content="https://castlock.thoughtfold.app">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://castlock.thoughtfold.app/assets/castlock-gallery-1-cast-library.png">
+
+  <!-- Twitter/X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CastLock — Keep AI Characters Consistent in Gemini & ChatGPT">
+  <meta name="twitter:description" content="Lock a character's hair, face, wardrobe, and small details into one prompt. Reuse it in Gemini or ChatGPT. $50, once.">
+  <meta name="twitter:image" content="https://castlock.thoughtfold.app/assets/castlock-gallery-1-cast-library.png">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "CastLock",
+    "operatingSystem": "macOS",
+    "applicationCategory": "DesignApplication",
+    "image": "https://castlock.thoughtfold.app/assets/castlock-gallery-1-cast-library.png",
+    "description": "CastLock locks a character's hair, face, wardrobe, and small details into one reusable prompt, so AI-generated images in Gemini and ChatGPT stay consistent across every generation.",
+    "url": "https://castlock.thoughtfold.app",
+    "brand": { "@type": "Brand", "name": "ThoughtFold Studio" },
+    "offers": {
+      "@type": "Offer",
+      "price": "50",
+      "priceCurrency": "USD",
+      "priceValidUntil": "2027-01-01",
+      "availability": "https://schema.org/InStock",
+      "url": "https://whop.com/thoughtfold-studio/castlock"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why does my AI-generated character keep changing?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Gemini and ChatGPT don't remember your character between images. Every new prompt starts from zero, so small details drift. It's not just about asking for the same shot twice, either: put that character in a forest, then a hallway, then a rooftop at night, and each new scene resets from zero unless something tells the model otherwise. CastLock locks the traits that matter into one reusable prompt, so the model gets the same instructions every time, in every scene."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does CastLock work with Midjourney?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Not yet. CastLock supports Gemini and ChatGPT today. Midjourney's prompt style is different enough — short, tag-based — that it needs its own version. That's planned, not shipped."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is CastLock a subscription?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. $50, once. No monthly charge, no tiers, no upsell screen down the road."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does CastLock generate the images for me?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. CastLock compiles the prompt — you paste it into your own Gemini or ChatGPT account and generate there. No API costs passed to you, no vendor lock-in, and your work stays in the tool you already have open. What CastLock does instead: keep every character, every scene, and every approved image organized in one place, so nothing gets lost between projects."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Who is CastLock built for?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Tabletop GMs running a campaign's worth of NPCs. Novelists tracking a cast across chapters. Indie devs, webcomic artists, worldbuilders — anyone generating the same character more than once and watching the face slide a little further every time."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Whop embedded checkout -->
+  <script async defer src="https://js.whop.com/static/checkout/loader.js"></script>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="tf-header">
+    <div class="container header-inner">
+      <a href="/" class="logo-link" aria-label="CastLock Home">
+        <img src="assets/castlock-lockup.svg" alt="CastLock" class="logo-lockup" />
+      </a>
+      <div class="actions">
+        <a href="/guide" class="nav-link">User Guide</a>
+        <a href="#pricing" onclick="gtag('event','click_whop_cta')" class="btn-primary">Get CastLock</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <span class="pill-badge">● Character consistency for Mac</span>
+        <h1 class="hero-headline">Same character. Every time. <span class="clay">No drift.</span></h1>
+        <p class="hero-subheadline">CastLock locks a character's hair, face, wardrobe, and small details into one prompt. Reuse it in Gemini or ChatGPT — a desert at noon, an apartment at midnight, a rooftop in the rain — and the character in scene ten still looks like the one you started with.</p>
+        <div class="cta-wrapper">
+          <a href="#pricing" onclick="gtag('event','click_whop_cta')" class="btn-large">Get CastLock</a>
+          <p class="cta-sub">$50, once. macOS.</p>
+        </div>
+
+        <div class="hero-visual">
+          <video autoplay muted loop playsinline preload="auto">
+            <source src="assets/castlock-hero-motion.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- Three screens -->
+    <section class="section">
+      <div class="container">
+        <div class="screens-heading">
+          <span class="section-eyebrow">Inside the app</span>
+          <h2>Three screens, one locked spec.</h2>
+        </div>
+
+        <div class="screen-row">
+          <div class="screen-image">
+            <img src="assets/castlock-screen-1-cast-library.png" alt="CastLock Cast Library screen showing a character roster with locked traits" loading="lazy">
+          </div>
+          <div class="screen-text">
+            <img class="screen-icon" src="assets/castlock-icon.png" alt="" />
+            <p class="screen-caption">Every character, one <span class="clay">locked</span> library.</p>
+          </div>
+        </div>
+
+        <div class="screen-row reverse">
+          <div class="screen-text">
+            <img class="screen-icon" src="assets/castlock-icon.png" alt="" />
+            <p class="screen-caption">Lock the spec <span class="clay">once</span>. Reuse it everywhere.</p>
+          </div>
+          <div class="screen-image">
+            <img src="assets/castlock-screen-2-character-detail.png" alt="CastLock Character Detail screen showing locked traits and consistency anchors" loading="lazy">
+          </div>
+        </div>
+
+        <div class="screen-row">
+          <div class="screen-image">
+            <img src="assets/castlock-screen-3-extraction-prompt.png" alt="CastLock Extraction Prompt modal showing the copy-paste workflow" loading="lazy">
+          </div>
+          <div class="screen-text">
+            <img class="screen-icon" src="assets/castlock-icon.png" alt="" />
+            <p class="screen-caption">Copy the prompt. Paste it <span class="clay">anywhere</span>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Organizational value -->
+    <section class="section">
+      <div class="container text-center">
+        <span class="section-eyebrow">Beyond the prompt</span>
+        <h2 style="font-size: 44px; max-width: 780px; margin: 0 auto 28px;">It's not just a prompt. It's your whole cast, organized.</h2>
+        <div class="guide-container">
+          <p style="font-size: 19px; color: var(--text-secondary); margin-bottom: 20px;">CastLock organizes every character, every scene, and every approved image into Workspaces and a Cast Library that stick around after the project ends. Build a character once. Reuse it in the next campaign, the next chapter, the next client job — without re-extracting a single trait.</p>
+          <p style="font-size: 19px; color: var(--text-secondary);">A tabletop GM ends up with a season's worth of NPCs sitting in one library. A novelist ends up with a whole cast that doesn't need re-explaining in chapter twelve. That's the part a single prompt, on its own, can't do.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section pricing-section" id="pricing">
+      <div class="container pricing-grid">
+        <div>
+          <h2>$50. Once.</h2>
+          <p>You buy it once. It runs on your Mac. There's no subscription creeping onto your card every month you forgot to cancel.</p>
+        </div>
+        <div class="checkout-card">
+          <p class="checkout-note">One-time purchase. macOS. Lifetime updates on the locked spec format.</p>
+          <div class="whop-checkout-wrapper"
+            data-whop-checkout-plan-id="plan_eegCo0tiYlQXb"
+            data-whop-checkout-theme="dark"
+            data-whop-checkout-theme-accent-color="#B3654F"
+            data-whop-checkout-theme-background-color="#1B2250"
+            data-whop-checkout-return-url="https://castlock.thoughtfold.app/?checkout=complete"
+          ></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+      <div class="container">
+        <div class="faq-heading">
+          <span class="section-eyebrow">FAQ</span>
+          <h2>Questions.</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>Why does my AI-generated character keep changing?</h3>
+            <p>Gemini and ChatGPT don't remember your character between images. Every new prompt starts from zero, so small details drift — hair color shifts, the face changes, the outfit from panel three doesn't match panel four. It's not just about asking for the same shot twice, either: put that character in a forest, then a hallway, then a rooftop at night, and each new scene resets from zero unless something tells the model otherwise. CastLock locks the traits that matter into one reusable prompt, so the model gets the same instructions every time, in every scene.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Does CastLock work with Midjourney?</h3>
+            <p>Not yet. CastLock supports Gemini and ChatGPT today. Midjourney's prompt style is different enough — short, tag-based — that it needs its own version. That's planned, not shipped.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Is CastLock a subscription?</h3>
+            <p>No. $50, once. No monthly charge, no tiers, no upsell screen down the road.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Does CastLock generate the images for me?</h3>
+            <p>No. CastLock compiles the prompt — you paste it into your own Gemini or ChatGPT account and generate there. No API costs passed to you, no vendor lock-in, and your work stays in the tool you already have open. What CastLock does instead: keep every character, every scene, and every approved image organized in one place, so nothing gets lost between projects.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Who is CastLock built for?</h3>
+            <p>Tabletop GMs running a campaign's worth of NPCs. Novelists tracking a cast across chapters. Indie devs, webcomic artists, worldbuilders — anyone generating the same character more than once and watching the face slide a little further every time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/castlock-lockup.svg" alt="CastLock" class="footer-lockup" />
+        <span>— a ThoughtFold Studio product</span>
+      </div>
+      <div class="footer-links">
+        <a href="/guide">User Guide</a>
+        <a href="/legal">Legal</a>
+      </div>
+    </div>
+    <div class="container footer-studio">
+      <span class="footer-studio-label">More from ThoughtFold Studio</span>
+      <a href="https://thoughtfold.app">ThoughtFold</a>
+      <a href="https://toolkit.thoughtfold.app">The Corporate AI Toolkit</a>
+      <a href="https://ghostwriter.thoughtfold.app">The LinkedIn Ghostwriter OS</a>
+    </div>
+  </footer>
+
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+  </script>
+
+  <!-- Fullscreen screenshot viewer: tap a screenshot to view it fullscreen,
+       swipe down to dismiss, swipe left/right (or arrow keys) to move
+       between the three screenshots — modeled on the Messages photo viewer. -->
+  <script>
+    (function () {
+      var images = Array.prototype.slice.call(document.querySelectorAll('.screen-image img'));
+      if (!images.length) return;
+
+      var overlay = document.createElement('div');
+      overlay.className = 'lightbox-overlay';
+      overlay.setAttribute('role', 'dialog');
+      overlay.setAttribute('aria-modal', 'true');
+      overlay.setAttribute('aria-label', 'Screenshot viewer');
+      overlay.innerHTML =
+        '<button type="button" class="lightbox-close" aria-label="Close">&times;</button>' +
+        '<button type="button" class="lightbox-nav prev" aria-label="Previous screenshot">&#8249;</button>' +
+        '<div class="lightbox-img-wrap"><img alt=""></div>' +
+        '<button type="button" class="lightbox-nav next" aria-label="Next screenshot">&#8250;</button>' +
+        '<div class="lightbox-dots"></div>';
+      document.body.appendChild(overlay);
+
+      var imgWrap = overlay.querySelector('.lightbox-img-wrap');
+      var lightboxImg = imgWrap.querySelector('img');
+      var closeBtn = overlay.querySelector('.lightbox-close');
+      var prevBtn = overlay.querySelector('.lightbox-nav.prev');
+      var nextBtn = overlay.querySelector('.lightbox-nav.next');
+      var dotsWrap = overlay.querySelector('.lightbox-dots');
+      var currentIndex = 0;
+      var lastFocused = null;
+
+      images.forEach(function () {
+        var dot = document.createElement('span');
+        dot.className = 'lightbox-dot';
+        dotsWrap.appendChild(dot);
+      });
+      var dots = Array.prototype.slice.call(dotsWrap.children);
+
+      images.forEach(function (img, i) {
+        img.classList.add('screen-image-tappable');
+        img.setAttribute('tabindex', '0');
+        img.setAttribute('role', 'button');
+        img.setAttribute('aria-label', 'View screenshot fullscreen');
+        img.addEventListener('click', function () { open(i); });
+        img.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(i); }
+        });
+      });
+
+      function render() {
+        lightboxImg.src = images[currentIndex].src;
+        lightboxImg.alt = images[currentIndex].alt || '';
+        dots.forEach(function (d, i) { d.classList.toggle('active', i === currentIndex); });
+        prevBtn.style.visibility = currentIndex === 0 ? 'hidden' : 'visible';
+        nextBtn.style.visibility = currentIndex === images.length - 1 ? 'hidden' : 'visible';
+      }
+
+      function open(i) {
+        currentIndex = i;
+        lastFocused = document.activeElement;
+        render();
+        overlay.classList.add('active');
+        document.body.style.overflow = 'hidden';
+        closeBtn.focus();
+      }
+
+      function close() {
+        overlay.classList.remove('active');
+        document.body.style.overflow = '';
+        imgWrap.style.transform = '';
+        imgWrap.style.opacity = '';
+        if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
+      }
+
+      function go(delta) {
+        var next = currentIndex + delta;
+        if (next < 0 || next >= images.length) return;
+        currentIndex = next;
+        render();
+      }
+
+      closeBtn.addEventListener('click', close);
+      prevBtn.addEventListener('click', function () { go(-1); });
+      nextBtn.addEventListener('click', function () { go(1); });
+      overlay.addEventListener('click', function (e) {
+        if (e.target === overlay) close();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (!overlay.classList.contains('active')) return;
+        if (e.key === 'Escape') close();
+        if (e.key === 'ArrowLeft') go(-1);
+        if (e.key === 'ArrowRight') go(1);
+      });
+
+      // Touch gestures: swipe down to dismiss, swipe left/right to switch —
+      // matches the Messages/Photos fullscreen-image feel.
+      var touchStartX = 0, touchStartY = 0, touchDX = 0, touchDY = 0, dragging = false;
+
+      imgWrap.addEventListener('touchstart', function (e) {
+        if (e.touches.length !== 1) return;
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+        dragging = true;
+        imgWrap.style.transition = 'none';
+      }, { passive: true });
+
+      imgWrap.addEventListener('touchmove', function (e) {
+        if (!dragging) return;
+        touchDX = e.touches[0].clientX - touchStartX;
+        touchDY = e.touches[0].clientY - touchStartY;
+        if (Math.abs(touchDY) > Math.abs(touchDX)) {
+          imgWrap.style.transform = 'translateY(' + touchDY + 'px)';
+          imgWrap.style.opacity = String(Math.max(1 - Math.abs(touchDY) / 400, 0.3));
+        } else {
+          imgWrap.style.transform = 'translateX(' + touchDX + 'px)';
+        }
+      }, { passive: true });
+
+      imgWrap.addEventListener('touchend', function () {
+        if (!dragging) return;
+        dragging = false;
+        imgWrap.style.transition = 'transform 0.25s ease, opacity 0.25s ease';
+
+        var absDX = Math.abs(touchDX), absDY = Math.abs(touchDY);
+
+        if (absDY > absDX && absDY > 90) {
+          close();
+        } else if (absDX > absDY && absDX > 60) {
+          go(touchDX < 0 ? 1 : -1);
+          imgWrap.style.transform = '';
+          imgWrap.style.opacity = '';
+        } else {
+          imgWrap.style.transform = '';
+          imgWrap.style.opacity = '';
+        }
+        touchDX = 0; touchDY = 0;
+      });
+    })();
+  </script>
+</body>
+</html>

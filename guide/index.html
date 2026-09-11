@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CastLock User Guide — Workspaces, Projects &amp; Cast Library, Explained</title>
+  <meta name="description" content="The CastLock User Guide: a reference to every part of the app — Workspaces, Projects, the Extraction Hub, Scene Dashboard, Cast Library, and Settings — written from the real app, with real screenshots.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" type="image/png" href="../assets/castlock-icon.png" />
+
+  <link rel="canonical" href="https://castlock.thoughtfold.app/guide">
+
+  <meta property="og:title" content="CastLock User Guide">
+  <meta property="og:description" content="A reference guide to every part of CastLock: Workspaces, Projects, the Extraction Hub, Scene Dashboard, Cast Library, and Settings.">
+  <meta property="og:url" content="https://castlock.thoughtfold.app/guide">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://castlock.thoughtfold.app/assets/castlock-gallery-2-character-detail.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "CastLock User Guide",
+    "description": "A reference guide to every part of CastLock: Workspaces, Projects, the Extraction Hub, Scene Dashboard, Cast Library, and Settings.",
+    "url": "https://castlock.thoughtfold.app/guide",
+    "publisher": { "@type": "Organization", "name": "ThoughtFold Studio" }
+  }
+  </script>
+</head>
+<body>
+
+  <header class="tf-header">
+    <div class="container header-inner">
+      <a href="/" class="logo-link" aria-label="CastLock Home">
+        <img src="../assets/castlock-lockup.svg" alt="CastLock" class="logo-lockup" />
+      </a>
+      <div class="actions">
+        <a href="/#pricing" onclick="gtag('event','click_whop_cta')" class="btn-primary">Get CastLock</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Guide hero -->
+    <section class="hero guide-hero">
+      <div class="container">
+        <span class="pill-badge">● User Guide</span>
+        <h1 class="hero-headline">How CastLock actually works.</h1>
+        <p class="hero-subheadline">A reference guide, organized by app area and written from hands-on testing of the real app. It's not a marketing walkthrough, so if something below looks different from what's on your screen, trust the app first — it's always the source of truth.</p>
+      </div>
+    </section>
+
+    <!-- Quick nav is a direct child of .guide-body, which spans every app-area
+         section below — that's what lets the sticky nav stay pinned across the
+         whole guide instead of unsticking after its own small section scrolls by -->
+    <div class="guide-body">
+    <div class="guide-layout container">
+      <aside class="guide-rail">
+        <div class="guide-rail-label">Contents</div>
+        <nav class="guide-nav" aria-label="Guide sections">
+          <a href="#workspaces"><span class="rail-bar"></span>Workspaces</a>
+          <a href="#projects"><span class="rail-bar"></span>Projects</a>
+          <a href="#cast-library"><span class="rail-bar"></span>Cast Library</a>
+          <a href="#general"><span class="rail-bar"></span>General &amp; Settings</a>
+          <a href="#faq"><span class="rail-bar"></span>FAQ</a>
+        </nav>
+        <a href="/#pricing" class="guide-rail-cta" onclick="gtag('event','click_whop_cta')">$50, once &rarr;</a>
+      </aside>
+      <main class="guide-main">
+
+    <!-- Workspaces -->
+    <section class="section guide-section" id="workspaces">
+      <div class="container guide-container">
+        <span class="guide-area-label">App area</span>
+        <h2 class="guide-h2">Workspaces</h2>
+        <p class="guide-p">A Workspace is the top-level container in CastLock. Every Project, Cast Group, and Character you create belongs to exactly one Workspace, and there's no shared pool sitting behind the scenes. Switch workspaces, and your whole Projects list and Cast Library switch with it — nothing from one ever shows up in another.</p>
+        <p class="guide-p">That separation is useful once you're juggling more than one kind of project. Say you're illustrating a children's-book series on the side while also doing paid character work for a client. Keep each in its own workspace, and the client's cast will never show up while you're browsing the book's.</p>
+
+        <h3 class="guide-h3">Creating and switching workspaces</h3>
+        <p class="guide-p">To switch workspaces, click the workspace name at the top of the sidebar. That opens a switcher listing every workspace you've created, with a checkmark next to whichever one is active. Click any other name and CastLock switches instantly, with no loading delay to wait through. To start a new one, click "+ New Workspace" and fill in a name and, if you want, a short description.</p>
+        <figure class="guide-img"><img src="../assets/guide/workspaces-01-switcher-dropdown.jpg" alt="CastLock workspace switcher dropdown in the sidebar"><figcaption><span class="fig-num">01</span><span>The workspace switcher, opened from the sidebar. A checkmark marks the active workspace.</span></figcaption></figure>
+        <figure class="guide-img"><img src="../assets/guide/workspaces-02-new-workspace-modal.jpg" alt="New Workspace creation modal"><figcaption><span class="fig-num">02</span><span>Creating a workspace: a name, and an optional description.</span></figcaption></figure>
+        <figure class="guide-img"><img src="../assets/guide/workspaces-03-switched-to-new-workspace.jpg" alt="CastLock sidebar after switching to a new workspace"><figcaption><span class="fig-num">03</span><span>After the switch, Projects and Cast Library are empty — the new workspace starts clean.</span></figcaption></figure>
+
+        <h3 class="guide-h3">Deleting a workspace</h3>
+        <p class="guide-p">Hover over a workspace in the switcher, and edit and delete icons appear.</p>
+        <figure class="guide-img"><img src="../assets/guide/workspaces-04-hover-edit-delete-icons.jpg" alt="Hover state showing edit and delete icons on a workspace"><figcaption><span class="fig-num">04</span><span>Edit and delete icons appear on hover.</span></figcaption></figure>
+        <p class="guide-p">If the workspace is empty, clicking delete removes it right away, with no confirmation dialog to click through. If it still holds any projects, cast groups, or characters, CastLock blocks the deletion outright and shows you a warning naming exactly what's still inside, so you know what to clear out first.</p>
+        <figure class="guide-img"><img src="../assets/guide/workspaces-05-delete-hard-block-warning.jpg" alt="Hard-block warning when deleting a non-empty workspace"><figcaption><span class="fig-num">05</span><span>The block warning names every item still inside the workspace.</span></figcaption></figure>
+        <div class="guide-callout">
+          <span class="guide-callout-label">Important</span>
+          <p><strong>No cascading delete, ever.</strong> CastLock will never delete your creative work just because you deleted the workspace it's sitting in. You always have to clear a workspace out yourself before it can go. Your first workspace starts out named "My Workspace," and you can rename it any time.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section guide-section guide-section-alt" id="projects">
+      <div class="container guide-container">
+        <span class="guide-area-label">App area</span>
+        <h2 class="guide-h2">Projects</h2>
+
+        <h3 class="guide-h3">Creating a project</h3>
+        <p class="guide-p">Click "Create New Project" to start. Give it a title, then choose a scenario type: single character if one protagonist carries every scene, or multi-character if more than one character appears together. Last, pick a working directory — this is where CastLock will save the images and reference materials this project generates.</p>
+        <figure class="guide-img"><img src="../assets/guide/projects-01-create-new-project-modal.jpg" alt="Create New Project modal"><figcaption><span class="fig-num">06</span><span>Title, scenario type, and working directory — the whole Create New Project modal.</span></figcaption></figure>
+
+        <h3 class="guide-h3">The setup form</h3>
+        <p class="guide-p">The setup form has four sections, and all of them live on one scrollable page, so you can fill it out top to bottom without hopping between screens.</p>
+        <p class="guide-p"><strong>Character Roster</strong> comes first. Each character gets its own card, where you add a name, the character's "most important visual traits" (the handful of details that absolutely can't vary), and an optional reference image. Next to the name field are two shortcuts worth knowing about: click <strong>Select from Library</strong> to pull in a character you've already built, which auto-fills their name and traits for you, or click <strong>Import JSON</strong> to load a character preset you exported earlier, through your Mac's native file picker.</p>
+        <figure class="guide-img"><img src="../assets/guide/projects-02-setup-character-roster.jpg" alt="Character Roster section of the project setup form"><figcaption><span class="fig-num">07</span><span>One card per character, with Select from Library and Import JSON beside the name field.</span></figcaption></figure>
+        <p class="guide-p">If you set the project to multi-character, a <strong>Pairwise Relationships</strong> field shows up below the roster. Use it to describe how the characters relate to each other physically in frame — who's taller, who's standing where — and CastLock folds that description into the compiled extraction prompt automatically.</p>
+
+        <p class="guide-p"><strong>The Scenes</strong> section works the same way: one card per scene, with a stepper at the top to add or remove them as you go. For each scene, write a description, add lighting direction if you want to control it, and check off which roster characters actually appear in that scene.</p>
+        <figure class="guide-img"><img src="../assets/guide/projects-03-setup-scenes-section.jpg" alt="Scenes section of the project setup form"><figcaption><span class="fig-num">08</span><span>Scene cards, with a stepper to add or remove scenes.</span></figcaption></figure>
+
+        <p class="guide-p"><strong>Style &amp; Specifications</strong> is where you set the overall look. Pick a Medium (this one's required), then Color &amp; Mood, Line Style, and Lighting to taste. Everything you choose compiles live into a Compiled Style Prompt Preview, so you can read exactly what you're about to lock in before you save. Set your target output dimensions and toggle a transparent background per image here too.</p>
+        <figure class="guide-img"><img src="../assets/guide/projects-04-setup-style-specifications.jpg" alt="Style and Specifications section of the project setup form"><figcaption><span class="fig-num">09</span><span>Medium is required; everything else is optional refinement.</span></figcaption></figure>
+        <figure class="guide-img"><img src="../assets/guide/projects-05-compiled-style-prompt-preview.jpg" alt="Compiled Style Prompt Preview and target dimensions"><figcaption><span class="fig-num">10</span><span>The Compiled Style Prompt Preview updates as you choose.</span></figcaption></figure>
+
+        <p class="guide-p"><strong>Local Files</strong> is the last section, and it's mostly a confirmation: it shows you the working directory where this project's generated images and reference materials will land.</p>
+        <figure class="guide-img"><img src="../assets/guide/projects-06-setup-local-files.jpg" alt="Local Files section of the project setup form"><figcaption><span class="fig-num">11</span><span>Local Files confirms where this project's output is saved.</span></figcaption></figure>
+
+        <h3 class="guide-h3">Extraction Hub</h3>
+        <p class="guide-p">Once you save the setup form, every character in the roster goes through its own two-step extraction. Step 1: copy the full compiled prompt CastLock builds for that character, and run it through Gemini or ChatGPT with the character's reference image attached. That prompt is made up of three required parts, each wrapped in exact delimiters: a JSON schema block, a <code>CHARACTER_OVERVIEW</code> block, and an <code>IDENTITY_RULES</code> block. Copy all three into the AI tool together — leave one out, and the response will fail to parse without telling you which part you missed.</p>
+        <figure class="guide-img guide-img--narrow"><img src="../assets/guide/projects-08-extraction-hub-full-prompt-view.jpg" alt="Extraction Hub showing the compiled extraction prompt and paste-response field"><figcaption><span class="fig-num">12</span><span>The full compiled extraction prompt, with the paste-response field below it.</span></figcaption></figure>
+        <p class="guide-p">Step 2: paste the AI's raw response back into CastLock and click Parse Response. If you pulled a character in through Select from Library, it already carries an EXTRACTED status, so it skips this whole flow.</p>
+        <figure class="guide-img"><img src="../assets/guide/projects-09-extraction-hub-paste-response.jpg" alt="Extraction Hub paste-response field showing a smart-quotes corruption in progress"><figcaption><span class="fig-num">13</span><span>What a smart-quotes corruption looks like in the paste field.</span></figcaption></figure>
+        <div class="guide-callout">
+          <span class="guide-callout-label">Known gotcha</span>
+          <p><strong>Known gotcha, confirmed directly:</strong> type text into the paste field instead of pasting an actual clipboard copy, and macOS will quietly swap your straight quotes for curly ones inside the JSON. That's enough to break the strict parser. Always paste from a real copy, never retype it — the screenshot above shows exactly what that corruption looks like when it happens.</p>
+        </div>
+        <p class="guide-p">Two things make extraction go smoother. Reference image quality matters most right here: a clear, well-lit photo produces a far more precise character preset than a blurry or heavily stylized one, so it's worth spending the effort before you run the prompt. And when you fill in locked traits, use them for the two or three details that genuinely can't drift, not everything about the character — locked traits get explicit priority in the extraction prompt, so the more you mark, the more the AI has to juggle at once.</p>
+
+        <h3 class="guide-h3">Scene Dashboard</h3>
+        <p class="guide-p">Each scene gets its own compiled prompt, built from the scene description, lighting, and the character's full visual identity: clothing, color palette, consistency anchors, and everything else locked in during extraction. Two buttons sit next to it. Copy Prompt does what it says. Switch to Browser brings Safari or Chrome to the front using an AppleScript-based tab reuse (or opens a new tab if neither is running), but it doesn't pre-fill or auto-navigate the prompt into the AI tool for you — copy the prompt first, switch over, then paste it in yourself.</p>
+        <figure class="guide-img"><img src="../assets/guide/projects-11-scene-dashboard-awaiting-image.jpg" alt="Scene Dashboard showing a compiled prompt and image upload slots for a scene awaiting an image"><figcaption><span class="fig-num">14</span><span>A scene awaiting its image, with both drag-and-drop slots.</span></figcaption></figure>
+        <p class="guide-p">Below the prompt are two drag-and-drop slots: one for the Processed Image, and an optional one for an Upscaled Image. Once you approve a scene, it locks in and gets stored in the project directory. From there, the approved-state card shows the final image alongside Copy Image to Clipboard and Revert to Review, in case you change your mind.</p>
+        <figure class="guide-img"><img src="../assets/guide/projects-10-scene-dashboard-approved.jpg" alt="Scene Dashboard showing an approved scene"><figcaption><span class="fig-num">15</span><span>An approved scene, with Copy Image to Clipboard and Revert to Review.</span></figcaption></figure>
+
+        <h3 class="guide-h3">Deleting a project</h3>
+        <p class="guide-p">Click the trash icon on a project card, and it deletes right away, with no confirmation dialog. Its characters don't go with it, though. They land in an "Unassigned / Roster" group inside the Cast Library, the same block-don't-cascade approach CastLock uses for workspace deletion.</p>
+        <figure class="guide-img"><img src="../assets/guide/projects-07-project-card-before-delete.jpg" alt="Project card showing the delete icon"><figcaption><span class="fig-num">16</span><span>The delete icon on a project card. There's no confirmation step after it.</span></figcaption></figure>
+
+        <h3 class="guide-h3">Delivery Hub</h3>
+        <p class="guide-p">Once every scene is approved, final packaging pulls it all together into one ZIP: a character bible PDF, the approved scene images, and each character's individual JSON preset.</p>
+      </div>
+    </section>
+
+    <!-- Cast Library -->
+    <section class="section guide-section" id="cast-library">
+      <div class="container guide-container">
+        <span class="guide-area-label">App area</span>
+        <h2 class="guide-h2">Cast Library</h2>
+        <p class="guide-p">The Cast Library holds every character you've extracted or created in this workspace, and it sticks around independent of any single project. Characters are organized into groups, usually named after whichever project they first came from.</p>
+        <p class="guide-p">Each character's card shows its Locked Traits, Consistency Anchors, and a status tag: BASELINE if you entered it manually, EXTRACTED if it went through the extraction flow. Copy JSON, download, and delete icons sit alongside.</p>
+        <figure class="guide-img"><img src="../assets/guide/cast-library-01-character-detail-page.jpg" alt="Character detail page showing Locked Traits, Consistency Anchors, and Associated Projects"><figcaption><span class="fig-num">17</span><span>A character detail page: Locked Traits, Consistency Anchors, and Associated Projects.</span></figcaption></figure>
+
+        <h3 class="guide-h3">Adding a character directly</h3>
+        <p class="guide-p">Click "+ New Character" and a simple modal opens: name, locked traits, and an optional reference image. This is direct manual entry, not the extraction flow, so you won't see Select-from-Library or Import-JSON shortcuts here — you're already in the library, after all.</p>
+
+        <h3 class="guide-h3">Reusing a character across projects</h3>
+        <p class="guide-p">This is the whole point of the Cast Library. Open any project's setup form, click "Select from Library," and you'll see a list of your existing characters with a preview of their traits. Pick one, and CastLock auto-fills that roster slot's name and visual traits straight from the saved record. It works end to end, including reusing the same character across several projects at the same time.</p>
+        <p class="guide-p">"Import JSON" skips CastLock's own interface entirely and opens your Mac's native file picker. Point it at a character JSON you exported earlier, and it loads straight in.</p>
+
+        <h3 class="guide-h3">Reference Sheet</h3>
+        <p class="guide-p">Every cast group has its own "Reference Sheet" button. Click it, and CastLock generates a PDF and prompts you with a native macOS save dialog to choose where it goes.</p>
+        <figure class="guide-img"><img src="../assets/guide/cast-library-02-reference-sheet-save-dialog.jpg" alt="Native macOS save dialog for a Reference Sheet PDF"><figcaption><span class="fig-num">18</span><span>The native macOS save dialog for a generated Reference Sheet PDF.</span></figcaption></figure>
+
+        <h3 class="guide-h3">New Cast Group</h3>
+        <p class="guide-p">On the Projects page, next to "+ New project" in the top right, you'll find "+ New Cast Group." Click it, name the group, and check off which existing Cast Library characters belong in it, then click "Create Group" to save. It's a manual, deliberate way to bundle characters together outside of any single project, separate from the grouping CastLock does automatically per project.</p>
+
+        <h3 class="guide-h3">Deleting a character</h3>
+        <p class="guide-p">Click the trash icon, and the character is gone right away. There's no confirmation dialog, consistent with how CastLock handles project and workspace deletion too.</p>
+      </div>
+    </section>
+
+    <!-- General / Settings -->
+    <section class="section guide-section guide-section-alt" id="general">
+      <div class="container guide-container">
+        <span class="guide-area-label">App area</span>
+        <h2 class="guide-h2">General &amp; Settings</h2>
+        <p class="guide-p">Open Settings with Cmd+, and you'll find one simple panel: a Working Directory field (the app-level default, separate from each project's own), the App Version, a Support email link, and Replay Welcome Guide, which re-runs the walkthrough you saw on first launch.</p>
+        <figure class="guide-img"><img src="../assets/guide/general-01-settings-modal.jpg" alt="CastLock Settings modal"><figcaption><span class="fig-num">19</span><span>The whole Settings panel — four fields, no destructive actions.</span></figcaption></figure>
+        <div class="guide-callout">
+          <p>There's no "Hard Reset All App Data" button hiding in here, or any other destructive action anywhere in Settings.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section guide-faq-section" id="faq">
+      <div class="container">
+        <div class="faq-heading text-center">
+          <span class="section-eyebrow">Questions</span>
+          <h2>FAQ</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>Why does my AI-generated character keep changing?</h3>
+            <p>Gemini and ChatGPT don't remember your character between images. Every new prompt starts from zero, so small details drift — hair color shifts, the face changes, the outfit from panel three doesn't match panel four. It's not just about asking for the same shot twice, either: put that character in a forest, then a hallway, then a rooftop at night, and each new scene resets from zero unless something tells the model otherwise. CastLock locks the traits that matter into one reusable prompt, so the model gets the same instructions every time, in every scene.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Does CastLock work with Midjourney?</h3>
+            <p>Not yet. CastLock supports Gemini and ChatGPT today. Midjourney's prompt style is different enough — short, tag-based — that it needs its own version. That's planned, not shipped.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Is CastLock a subscription?</h3>
+            <p>No. $50, once. No monthly charge, no tiers, no upsell screen down the road.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Does CastLock generate the images for me?</h3>
+            <p>No. CastLock compiles the prompt — you paste it into your own Gemini or ChatGPT account and generate there. No API costs passed to you, no vendor lock-in, and your work stays in the tool you already have open. What CastLock does instead: keep every character, every scene, and every approved image organized in one place, so nothing gets lost between projects.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What happens if I delete something by accident?</h3>
+            <p>Projects, characters, and empty workspaces all delete instantly with no confirmation prompt, so it's worth being deliberate with the trash icon. One safety net: deleting a project doesn't delete its characters — they move to an "Unassigned / Roster" group in the Cast Library instead of disappearing.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Who is CastLock built for?</h3>
+            <p>Tabletop GMs running a campaign's worth of NPCs. Novelists tracking a cast across chapters. Indie devs, webcomic artists, worldbuilders — anyone generating the same character more than once and watching the face slide a little further every time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+      </main>
+    </div>
+    </div>
+
+    <!-- CTA -->
+    <section class="section guide-cta-section">
+      <div class="container text-center">
+        <h2 class="guide-h2">Ready to lock your first character?</h2>
+        <p class="guide-p guide-cta-p">$50, once. macOS. No subscription.</p>
+        <a href="/#pricing" onclick="gtag('event','click_whop_cta')" class="btn-large">Get CastLock</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="../assets/castlock-lockup.svg" alt="CastLock" class="footer-lockup" />
+        <span>— a ThoughtFold Studio product</span>
+      </div>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/legal">Legal</a>
+      </div>
+    </div>
+    <div class="container footer-studio">
+      <span class="footer-studio-label">More from ThoughtFold Studio</span>
+      <a href="https://thoughtfold.app">ThoughtFold</a>
+      <a href="https://toolkit.thoughtfold.app">The Corporate AI Toolkit</a>
+      <a href="https://ghostwriter.thoughtfold.app">The LinkedIn Ghostwriter OS</a>
+    </div>
+  </footer>
+
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+  </script>
+
+  <script>
+    // Guide "you are here" rail indicator. Walks up from the first section to
+    // find its real scrolling ancestor (computed overflow-y + actual scroll
+    // height) rather than assuming window, since the guide can end up nested
+    // inside a scroll container depending on layout. Falls back to window.
+    (function () {
+      var sectionIds = ['workspaces', 'projects', 'cast-library', 'general', 'faq'];
+      var navLinks = Array.prototype.slice.call(document.querySelectorAll('.guide-nav a'));
+      if (!navLinks.length) return;
+
+      var first = document.getElementById(sectionIds[0]);
+      if (!first) return;
+      var scroller = first.parentElement;
+      while (scroller && scroller !== document.body) {
+        var oy = getComputedStyle(scroller).overflowY;
+        if ((oy === 'auto' || oy === 'scroll') && scroller.scrollHeight > scroller.clientHeight + 1) break;
+        scroller = scroller.parentElement;
+      }
+      if (!scroller || scroller === document.body) scroller = window;
+
+      function setActive(id) {
+        navLinks.forEach(function (a) {
+          a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+        });
+      }
+
+      function onScroll() {
+        var active = sectionIds[0];
+        for (var i = 0; i < sectionIds.length; i++) {
+          var el = document.getElementById(sectionIds[i]);
+          if (el && el.getBoundingClientRect().top <= 200) active = sectionIds[i];
+        }
+        setActive(active);
+      }
+
+      scroller.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    })();
+  </script>
+</body>
+</html>
