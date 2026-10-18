@@ -99,8 +99,8 @@
   }
   </script>
 
-  <!-- Whop embedded checkout -->
-  <script async defer src="https://js.whop.com/static/checkout/loader.js"></script>
+  <!-- Whop Elements checkout -->
+  <script src="https://cdn.whop.com/elements/amber/elements.js" data-whop-elements></script>
 </head>
 <body>
 
@@ -198,13 +198,20 @@
         </div>
         <div class="checkout-card">
           <p class="checkout-note">One-time purchase. macOS. Lifetime updates on the locked spec format.</p>
-          <div class="whop-checkout-wrapper"
-            data-whop-checkout-plan-id="plan_eegCo0tiYlQXb"
-            data-whop-checkout-theme="dark"
-            data-whop-checkout-theme-accent-color="#B3654F"
-            data-whop-checkout-theme-background-color="#1B2250"
-            data-whop-checkout-return-url="https://castlock.thoughtfold.app/?checkout=complete"
-          ></div>
+          <div id="checkout-container" class="whop-checkout-wrapper"></div>
+          <script type="module">
+            const checkout = window.WhopElements().checkout.create({
+              plan: 'plan_eegCo0tiYlQXb',
+              returnUrl: 'https://castlock.thoughtfold.app/?checkout=complete',
+              appearance: {
+                theme: { appearance: 'dark', accentColor: 'bronze' },
+                classes: {
+                  'whop-Checkout': { backgroundColor: '#1B2250' }
+                }
+              }
+            });
+            checkout.create('checkout').mount('#checkout-container');
+          </script>
         </div>
       </div>
     </section>
