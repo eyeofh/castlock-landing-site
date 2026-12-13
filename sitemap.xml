@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://castlock.thoughtfold.app/</loc>
-    <lastmod>2026-09-18</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://castlock.thoughtfold.app/guide/</loc>
-    <lastmod>2026-09-18</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -17,5 +17,9 @@
     <lastmod>2026-09-18</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://castlock.thoughtfold.app/guides/consistent-ai-characters/</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
 </urlset>

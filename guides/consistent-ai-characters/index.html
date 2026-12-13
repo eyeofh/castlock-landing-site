@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Keep the Same AI Character Across Scenes | CastLock</title>
+  <meta name="description" content="Keep an AI character recognizable across scenes. Save their visual traits in CastLock, reuse them in scene prompts, and compare the results in Gemini or ChatGPT.">
+  <link rel="canonical" href="https://castlock.thoughtfold.app/guides/consistent-ai-characters/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How to Keep the Same AI Character Across Scenes | CastLock">
+  <meta property="og:description" content="Keep an AI character recognizable across scenes. Save their visual traits in CastLock, reuse them in scene prompts, and compare the results in Gemini or ChatGPT.">
+  <meta property="og:url" content="https://castlock.thoughtfold.app/guides/consistent-ai-characters/">
+  <meta property="og:image" content="https://castlock.thoughtfold.app/assets/castlock-two-scenes-social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Illustrated example of Mara in two scenes with the same right-cheek bandage.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" type="image/png" href="/assets/castlock-icon.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Keep the Same AI Character Across Scenes With CastLock","description":"Keep an AI character recognizable across scenes. Save their visual traits in CastLock, reuse them in scene prompts, and compare the results in Gemini or ChatGPT.","mainEntityOfPage":"https://castlock.thoughtfold.app/guides/consistent-ai-characters/","image":"https://castlock.thoughtfold.app/assets/castlock-two-scenes-social.jpg","datePublished":"2026-12-13","author":{"@type":"Person","name":"David Beaver"},"publisher":{"@type":"Organization","name":"ThoughtFold Studio"}}</script>
+</head>
+<body>
+  <header class="tf-header">
+    <div class="container header-inner">
+      <a href="/" class="logo-link" aria-label="CastLock Home"><img src="/assets/castlock-lockup.svg" alt="CastLock" class="logo-lockup"></a>
+      <div class="actions"><a href="/#pricing" class="btn-primary" data-castlock-cta>Get CastLock</a></div>
+    </div>
+  </header>
+  <main>
+    <article class="section guide-section">
+      <div class="container guide-container">
+        <h1 class="guide-h2">How to Keep the Same AI Character Across Scenes With CastLock</h1>
+        <p class="guide-p">By David Beaver, creator of CastLock</p>
+        <p class="guide-p">The first image is right. In the next one, the coat has changed, the scar has moved, and you’re looking at somebody who could be your character’s cousin.</p>
+        <p class="guide-p">CastLock is a Mac app that saves the details that make a character recognizable and carries them into each scene prompt. You write what happens in the scene, copy the prompt, and generate the image in Gemini or ChatGPT.</p>
+        <figure class="guide-img">
+          <img src="/assets/castlock-two-scenes-social.jpg" width="1200" height="630" alt="Mara on a train platform and in a diner, with a bandage on her right cheek in both illustrations." decoding="async">
+          <figcaption>Illustrated example.</figcaption>
+        </figure>
+        <h2 class="guide-h2">Start with one character and two scenes</h2>
+        <ol class="guide-steps">
+          <li><strong>Save the details you’d notice if they changed.</strong> Add your character to the <strong>Cast Library</strong>. Give them a reference image if you have one, and write down the details you want to carry through. “A small scar on her right cheek” gives you more to work with than “a distinctive face.”</li>
+          <li><strong>Put the same character in two different places.</strong> In your project, use <strong>Select from Library</strong> to bring in the saved character. Try a train platform at noon and a diner after dark. Describe the action and lighting for each scene. CastLock brings the saved character details into both prompts.</li>
+          <li><strong>Generate each shot and put them side by side.</strong> Click <strong>Copy Prompt</strong> on the scene, paste it into Gemini or ChatGPT, and attach the same reference image each time. Drag the results back into CastLock to review them. Look at the details you picked in step one. Can you tell it’s the same person before you look at the name?</li>
+        </ol>
+        <p class="guide-p">Two scenes are enough to see where things hold up and where you need another pass. Once you have a character you can recognize from one shot to the next, you can get back to making the story.</p>
+        <p><a class="btn-large" href="/#pricing" data-castlock-cta>See CastLock for Mac</a></p>
+        <p><a href="/guide/">Read the full CastLock user guide</a></p>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner">
+    <div class="footer-brand"><img src="/assets/castlock-lockup.svg" alt="CastLock" class="footer-lockup"></div>
+    <div class="footer-links"><a href="/">Home</a><a href="/guide/">User Guide</a><a href="/legal/">Legal</a></div>
+  </div></footer>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { window.dataLayer.push(arguments); }
+    const campaign = new URLSearchParams(window.location.search);
+    for (const link of document.querySelectorAll('[data-castlock-cta]')) {
+      const checkoutPage = new URL(link.href);
+      for (const name of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content']) {
+        const value = campaign.get(name);
+        if (value) checkoutPage.searchParams.set(name, value);
+      }
+      link.href = checkoutPage.href;
+      link.addEventListener('click', () => gtag('event', 'click_whop_cta'));
+    }
+  </script>
+</body>
+</html>
