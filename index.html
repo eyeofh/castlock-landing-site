@@ -202,9 +202,33 @@
           <p class="checkout-note">One-time purchase. macOS. Lifetime updates on the locked spec format.</p>
           <div id="checkout-container" class="whop-checkout-wrapper"></div>
           <script type="module">
+            const params = new URLSearchParams(window.location.search);
+            const campaign = 'castlock_character_consistency';
+            const placements = {
+              facebook: { medium: 'organic_social', content: ['studio_post', 'studio_reel'] },
+              linkedin: { medium: 'organic_social', content: ['founder_post', 'founder_video'] },
+              whop: { medium: 'community', content: ['studio_post'] }
+            };
+            const source = params.get('utm_source');
+            const content = params.get('utm_content');
+            const placement = Object.hasOwn(placements, source) ? placements[source] : undefined;
+            const attribution = placement
+              && params.get('utm_campaign') === campaign
+              && params.get('utm_medium') === placement.medium
+              && placement.content.includes(content)
+              ? { utmSource: source, utmMedium: placement.medium, utmCampaign: campaign, utmContent: content }
+              : undefined;
+
             const checkout = window.WhopElements().checkout.create({
               plan: 'plan_eegCo0tiYlQXb',
               returnUrl: 'https://castlock.thoughtfold.app/?checkout=complete',
+              ...(attribution && {
+                attribution,
+                metadata: {
+                  campaign,
+                  placement: `${source}/${content}`
+                }
+              }),
               appearance: {
                 theme: { appearance: 'dark', accentColor: 'bronze' },
                 classes: {
