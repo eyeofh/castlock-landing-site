@@ -2,14 +2,6 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <!-- Google tag for the ThoughtFold GA4 property -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8B4K1CM1C0"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { window.dataLayer.push(arguments); }
-    gtag('js', new Date());
-    gtag('config', 'G-8B4K1CM1C0', {allow_google_signals: false, allow_ad_personalization_signals: false});
-  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CastLock — Keep AI Characters Consistent in Gemini &amp; ChatGPT</title>
   <meta name="description" content="CastLock locks a character's hair, face, and wardrobe into one reusable prompt — so Gemini and ChatGPT stop redesigning them on image ten. $35, once.">
@@ -109,6 +101,7 @@
 
   <!-- Whop Elements checkout -->
   <script src="https://cdn.whop.com/elements/amber/elements.js" data-whop-elements></script>
+  <script src="/consent.js" defer data-analytics></script>
 </head>
 <body>
 
@@ -120,7 +113,7 @@
       </a>
       <div class="actions">
         <a href="/guide" class="nav-link">User Guide</a>
-        <a href="#pricing" onclick="gtag('event','click_whop_cta')" class="btn-primary">Get CastLock</a>
+        <a href="#pricing" data-castlock-cta class="btn-primary">Get CastLock</a>
       </div>
     </div>
   </header>
@@ -133,7 +126,7 @@
         <h1 class="hero-headline">Same character. Every time. <span class="clay">No drift.</span></h1>
         <p class="hero-subheadline">CastLock locks a character's hair, face, wardrobe, and small details into one prompt. Reuse it in Gemini or ChatGPT — a desert at noon, an apartment at midnight, a rooftop in the rain — and the character in scene ten still looks like the one you started with.</p>
         <div class="cta-wrapper">
-          <a href="#pricing" onclick="gtag('event','click_whop_cta')" class="btn-large">Get CastLock</a>
+          <a href="#pricing" data-castlock-cta class="btn-large">Get CastLock</a>
           <p class="cta-sub">$35, once. macOS.</p>
         </div>
 

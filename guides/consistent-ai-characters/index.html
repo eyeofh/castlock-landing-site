@@ -2,14 +2,6 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <!-- Google tag for the ThoughtFold GA4 property -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8B4K1CM1C0"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { window.dataLayer.push(arguments); }
-    gtag('js', new Date());
-    gtag('config', 'G-8B4K1CM1C0', {allow_google_signals: false, allow_ad_personalization_signals: false});
-  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>How to Keep the Same AI Character Across Scenes | CastLock</title>
   <meta name="description" content="Keep an AI character recognizable across scenes. Save their visual traits in CastLock, reuse them in scene prompts, and compare the results in Gemini or ChatGPT.">
@@ -29,6 +21,7 @@
   <link rel="stylesheet" href="/style.css">
   <link rel="icon" type="image/png" href="/assets/castlock-icon.png">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Keep the Same AI Character Across Scenes With CastLock","description":"Keep an AI character recognizable across scenes. Save their visual traits in CastLock, reuse them in scene prompts, and compare the results in Gemini or ChatGPT.","mainEntityOfPage":"https://castlock.thoughtfold.app/guides/consistent-ai-characters/","image":"https://castlock.thoughtfold.app/assets/castlock-two-scenes-social.jpg","datePublished":"2026-12-13","author":{"@type":"Person","name":"David Beaver"},"publisher":{"@type":"Organization","name":"ThoughtFold Studio"}}</script>
+  <script src="/consent.js" defer data-analytics></script>
 </head>
 <body>
   <header class="tf-header">
@@ -73,7 +66,6 @@
         if (value) checkoutPage.searchParams.set(name, value);
       }
       link.href = checkoutPage.href;
-      link.addEventListener('click', () => gtag('event', 'click_whop_cta'));
     }
   </script>
 </body>
