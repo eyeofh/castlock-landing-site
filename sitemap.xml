@@ -22,4 +22,34 @@
     <loc>https://castlock.thoughtfold.app/guides/consistent-ai-characters/</loc>
     <lastmod>2026-12-13</lastmod>
   </url>
+  <url>
+    <loc>https://castlock.thoughtfold.app/blog/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://castlock.thoughtfold.app/blog/keep-ai-character-consistent-chatgpt-scenes/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://castlock.thoughtfold.app/blog/consistent-character-prompts-gemini/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://castlock.thoughtfold.app/blog/ai-comic-character-consistency/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://castlock.thoughtfold.app/blog/stop-ai-face-outfit-drift-storyboards/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>

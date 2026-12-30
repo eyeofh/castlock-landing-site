@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stop AI Face and Outfit Drift in Storyboards | CastLock</title>
+  <meta name="description" content="Vague words like &#x27;casual outfit&#x27; let AI redraw your character every frame. Turn a baseline image into a locked spec and check every frame against it.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" type="image/png" href="/assets/castlock-icon.png" />
+
+  <link rel="canonical" href="https://castlock.thoughtfold.app/blog/stop-ai-face-outfit-drift-storyboards">
+
+  <meta property="og:title" content="Stop AI Face and Outfit Drift in Storyboards | CastLock">
+  <meta property="og:description" content="Vague words like &#x27;casual outfit&#x27; let AI redraw your character every frame. Turn a baseline image into a locked spec and check every frame against it.">
+  <meta property="og:url" content="https://castlock.thoughtfold.app/blog/stop-ai-face-outfit-drift-storyboards">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://castlock.thoughtfold.app/assets/castlock-gallery-2-character-detail.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "How to stop AI face and outfit drift in storyboards and campaigns",
+    "description": "Vague words like 'casual outfit' let AI redraw your character every frame. Turn a baseline image into a locked spec and check every frame against it.",
+    "url": "https://castlock.thoughtfold.app/blog/stop-ai-face-outfit-drift-storyboards",
+    "datePublished": "2026-12-30",
+    "dateModified": "2026-12-30",
+    "mainEntityOfPage": "https://castlock.thoughtfold.app/blog/stop-ai-face-outfit-drift-storyboards",
+    "image": "https://castlock.thoughtfold.app/assets/castlock-gallery-2-character-detail.png",
+    "author": { "@type": "Organization", "name": "ThoughtFold Studio" },
+    "publisher": { "@type": "Organization", "name": "ThoughtFold Studio" }
+  }
+  </script>
+  <script src="/consent.js" defer></script>
+</head>
+<body>
+
+  <header class="tf-header">
+    <div class="container header-inner">
+      <a href="/" class="logo-link" aria-label="CastLock Home">
+        <img src="/assets/castlock-lockup.svg" alt="CastLock" class="logo-lockup" />
+      </a>
+      <div class="actions">
+        <a href="/guide" class="nav-link">User Guide</a>
+        <a href="/blog" class="nav-link">Blog</a>
+        <a href="/#pricing" class="btn-primary">Get CastLock</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero guide-hero blog-hero">
+      <div class="container">
+        <span class="pill-badge">● Blog</span>
+        <h1 class="hero-headline blog-h1">How to stop AI face and outfit drift in storyboards and campaigns</h1>
+        <p class="hero-subheadline">The brief says "friendly face, casual outfit." By frame three the outfit is a hoodie, and nobody on the call can say whether that's wrong.</p>
+      </div>
+    </section>
+
+    <article class="blog-article">
+      <div class="container guide-container">
+        <h2 class="guide-h3">Why vague words cause drift</h2>
+        <p class="guide-p">"Casual outfit," "friendly face," "modern hairstyle." Each phrase leaves dozens of visual decisions open. In frame one, ChatGPT or Gemini draws a crewneck sweater and wavy brown hair. In frame two, the same words come back as a zip-up hoodie and straight hair.</p>
+        <p class="guide-p">That isn't random. It's an underspecified prompt. Every missing detail is a guess, and the guesses change when you change the background, the light or the camera distance.</p>
+        <h2 class="guide-h3">Turn the baseline image into a spec</h2>
+        <p class="guide-p">Choose the image you'd sign off on. Attach it to Gemini or ChatGPT and have the model list every fixed detail back to you before you build any frames. Then check that the list covers:</p>
+        <ul class="guide-list">
+          <li><strong>Identity and silhouette.</strong> Age range, build, height impression, posture.</li>
+          <li><strong>Face.</strong> Shape, skin tone, eyes, brows, nose, lips, fixed marks.</li>
+          <li><strong>Hair.</strong> Color, length, layering, part, styling.</li>
+          <li><strong>Wardrobe.</strong> Exact garments, colors, fabrics, collars, cuffs, closures, shoes.</li>
+        </ul>
+        <p class="guide-p">That list is now the source of truth. Don't touch it mid-storyboard unless the script calls for a costume change.</p>
+        <h2 class="guide-h3">Pasted notes versus a structured spec</h2>
+        <p class="guide-p">Pasting paragraphs into a scratch document works for two or three frames. Then someone tweaks a sentence and the collar disappears.</p>
+        <p class="guide-p">A structured spec gives each trait one place to live. CastLock's extraction prompt returns JSON for that reason. The locked traits sit apart from the scene instructions, so a lighting note can't quietly rewrite an eye color.</p>
+        <h2 class="guide-h3">Check every frame against the baseline</h2>
+        <ul class="guide-list guide-list-numbered">
+          <li><strong>Compare to the baseline, not the previous frame.</strong> Compare only to the last frame and slow drift builds up where you can't see it.</li>
+          <li><strong>Confirm every anchor is there</strong> and correctly shaped.</li>
+          <li><strong>Check that lighting didn't change anything.</strong> Hair color and fabric are the usual casualties.</li>
+        </ul>
+        <p class="guide-p">Catch a shift on frame four and it's a regeneration. Catch it on frame forty and it's a reshoot of the whole sequence.</p>
+        <p class="guide-p">CastLock builds the extraction prompt, parses the response, and keeps each character's spec in a cast library on your Mac. You paste the result into your own Gemini or ChatGPT account. $35, once, macOS only.</p>
+
+        <div class="blog-cta">
+          <span class="guide-callout-label">CastLock</span>
+          <p>One locked prompt per character, reused in Gemini or ChatGPT. $35, once. macOS.</p>
+          <a href="/#pricing" class="btn-primary">Get CastLock</a>
+        </div>
+
+        <div class="blog-more">
+          <span class="guide-area-label">More on this</span>
+          <a class="blog-card" href="/blog/keep-ai-character-consistent-chatgpt-scenes"><span class="blog-card-title">How to keep an AI character consistent in ChatGPT across scenes</span><span class="blog-card-text">The glasses are round in scene one and square in scene two. Here is why, and how to stop it.</span></a>
+          <a class="blog-card" href="/blog/consistent-character-prompts-gemini"><span class="blog-card-title">Consistent character prompts for Gemini: what to write down</span><span class="blog-card-text">Gemini follows a good description closely. A loose one gets followed just as closely.</span></a>
+          <a class="blog-card" href="/blog/ai-comic-character-consistency"><span class="blog-card-title">AI comic character consistency: keeping a cast steady panel to panel</span><span class="blog-card-text">Panel one, she has a scarf. Panel two, no scarf. Panel four, a different scarf.</span></a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="/assets/castlock-lockup.svg" alt="CastLock" class="footer-lockup" />
+        <span>— a ThoughtFold Studio product</span>
+      </div>
+      <div class="footer-links">
+        <a href="/guide">User Guide</a>
+        <a href="/blog">Blog</a>
+        <a href="/legal">Legal</a>
+      </div>
+    </div>
+    <div class="container footer-studio">
+      <span class="footer-studio-label">More from ThoughtFold Studio</span>
+      <a href="https://thoughtfold.app">ThoughtFold</a>
+      <a href="https://toolkit.thoughtfold.app">The Corporate AI Toolkit</a>
+      <a href="https://ghostwriter.thoughtfold.app">The LinkedIn Ghostwriter OS</a>
+    </div>
+  </footer>
+</body>
+</html>

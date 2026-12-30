@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Comic Character Consistency Across Panels | CastLock</title>
+  <meta name="description" content="How to keep comic characters looking the same panel to panel in Gemini and ChatGPT: a cast library, contrasting anchors, and a side-by-side check before each page.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" type="image/png" href="/assets/castlock-icon.png" />
+
+  <link rel="canonical" href="https://castlock.thoughtfold.app/blog/ai-comic-character-consistency">
+
+  <meta property="og:title" content="AI Comic Character Consistency Across Panels | CastLock">
+  <meta property="og:description" content="How to keep comic characters looking the same panel to panel in Gemini and ChatGPT: a cast library, contrasting anchors, and a side-by-side check before each page.">
+  <meta property="og:url" content="https://castlock.thoughtfold.app/blog/ai-comic-character-consistency">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://castlock.thoughtfold.app/assets/castlock-gallery-2-character-detail.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "AI comic character consistency: keeping a cast steady panel to panel",
+    "description": "How to keep comic characters looking the same panel to panel in Gemini and ChatGPT: a cast library, contrasting anchors, and a side-by-side check before each page.",
+    "url": "https://castlock.thoughtfold.app/blog/ai-comic-character-consistency",
+    "datePublished": "2026-12-30",
+    "dateModified": "2026-12-30",
+    "mainEntityOfPage": "https://castlock.thoughtfold.app/blog/ai-comic-character-consistency",
+    "image": "https://castlock.thoughtfold.app/assets/castlock-gallery-2-character-detail.png",
+    "author": { "@type": "Organization", "name": "ThoughtFold Studio" },
+    "publisher": { "@type": "Organization", "name": "ThoughtFold Studio" }
+  }
+  </script>
+  <script src="/consent.js" defer></script>
+</head>
+<body>
+
+  <header class="tf-header">
+    <div class="container header-inner">
+      <a href="/" class="logo-link" aria-label="CastLock Home">
+        <img src="/assets/castlock-lockup.svg" alt="CastLock" class="logo-lockup" />
+      </a>
+      <div class="actions">
+        <a href="/guide" class="nav-link">User Guide</a>
+        <a href="/blog" class="nav-link">Blog</a>
+        <a href="/#pricing" class="btn-primary">Get CastLock</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero guide-hero blog-hero">
+      <div class="container">
+        <span class="pill-badge">● Blog</span>
+        <h1 class="hero-headline blog-h1">AI comic character consistency: keeping a cast steady panel to panel</h1>
+        <p class="hero-subheadline">Panel one, she has a scarf. Panel two, no scarf. Panel four, a different scarf. Readers notice before you do, because the panels sit right next to each other.</p>
+      </div>
+    </section>
+
+    <article class="blog-article">
+      <div class="container guide-container">
+        <h2 class="guide-h3">Why comic pages break one prompt at a time</h2>
+        <p class="guide-p">A single illustration can survive a few quirks. A comic page puts four to six panels side by side, so a collar that changes shape or bangs that flip sides show up immediately.</p>
+        <p class="guide-p">Most people try to fix it by pasting old chat messages or typing longer descriptions on the fly. Over a ten-page issue, every hand edit drifts a little further from panel one. Add three or four recurring characters and the notes scatter. Every page turns into guesswork.</p>
+        <h2 class="guide-h3">Treat the cast like a model sheet</h2>
+        <p class="guide-p">Animation studios hand artists a model sheet so nobody has to remember what a character looks like. Do the same thing before you draw panel one. For every recurring character, record:</p>
+        <ul class="guide-list">
+          <li><strong>A baseline image.</strong> The one picture that defines the look.</li>
+          <li><strong>Locked traits.</strong> Face, hair, build and default wardrobe, in plain visual words.</li>
+          <li><strong>Anchors.</strong> Three to five details that appear in every panel.</li>
+        </ul>
+        <p class="guide-p">Keep each character as a reusable block in one place. When page twelve starts, you don't write a single trait from scratch. You copy the block for whoever's in the panel and add the action and the camera.</p>
+        <h2 class="guide-h3">Two characters in one panel</h2>
+        <p class="guide-p">Two-shots are where models mix people up: both characters get the same hair, or they trade coats. Three habits cut that down:</p>
+        <ul class="guide-list guide-list-numbered">
+          <li><strong>Contrast the anchors on purpose.</strong> Short silver hair and a dark trench coat next to braided auburn hair and a white uniform. Give the model something clear to keep apart.</li>
+          <li><strong>Label and place each character.</strong> Character A on the left with their spec. Character B on the right with theirs.</li>
+          <li><strong>One clear action each.</strong> Save tangled poses for after both characters hold their look in simple two-shots.</li>
+        </ul>
+        <h2 class="guide-h3">Props go first</h2>
+        <p class="guide-p">Small things drift fastest. A satchel, fingerless gloves, an emblem on a lapel. If a character carries it, put it in the anchors for the whole sequence.</p>
+        <p class="guide-p">Before you move to the next page, lay the panels side by side and check four things: hair silhouette, face proportions, collar and sleeves, recurring accessories. If one panel drifts, regenerate it from the same locked prompt with a tighter camera or pose note. Don't loosen the spec to fit the bad panel.</p>
+        <p class="guide-p">This is the job CastLock was built for: a cast library, one locked prompt per character, pasted into Gemini or ChatGPT. $35, once, Mac only. Gemini and ChatGPT are supported today. Midjourney isn't yet.</p>
+
+        <div class="blog-cta">
+          <span class="guide-callout-label">CastLock</span>
+          <p>One locked prompt per character, reused in Gemini or ChatGPT. $35, once. macOS.</p>
+          <a href="/#pricing" class="btn-primary">Get CastLock</a>
+        </div>
+
+        <div class="blog-more">
+          <span class="guide-area-label">More on this</span>
+          <a class="blog-card" href="/blog/keep-ai-character-consistent-chatgpt-scenes"><span class="blog-card-title">How to keep an AI character consistent in ChatGPT across scenes</span><span class="blog-card-text">The glasses are round in scene one and square in scene two. Here is why, and how to stop it.</span></a>
+          <a class="blog-card" href="/blog/consistent-character-prompts-gemini"><span class="blog-card-title">Consistent character prompts for Gemini: what to write down</span><span class="blog-card-text">Gemini follows a good description closely. A loose one gets followed just as closely.</span></a>
+          <a class="blog-card" href="/blog/stop-ai-face-outfit-drift-storyboards"><span class="blog-card-title">How to stop AI face and outfit drift in storyboards and campaigns</span><span class="blog-card-text">A brief says casual outfit. By frame three the outfit is a hoodie, and nobody can say whether that's wrong.</span></a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="/assets/castlock-lockup.svg" alt="CastLock" class="footer-lockup" />
+        <span>— a ThoughtFold Studio product</span>
+      </div>
+      <div class="footer-links">
+        <a href="/guide">User Guide</a>
+        <a href="/blog">Blog</a>
+        <a href="/legal">Legal</a>
+      </div>
+    </div>
+    <div class="container footer-studio">
+      <span class="footer-studio-label">More from ThoughtFold Studio</span>
+      <a href="https://thoughtfold.app">ThoughtFold</a>
+      <a href="https://toolkit.thoughtfold.app">The Corporate AI Toolkit</a>
+      <a href="https://ghostwriter.thoughtfold.app">The LinkedIn Ghostwriter OS</a>
+    </div>
+  </footer>
+</body>
+</html>
